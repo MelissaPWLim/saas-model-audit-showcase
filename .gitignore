@@ -1,0 +1,21 @@
+# Mac and Obsidian clutter
+.DS_Store
+.obsidian/
+
+# Excel lock files
+~$*
+
+# Client data and packaged files: never commit
+*.xlsx
+*.xlsm
+*.csv
+*.zip
+
+# The one fictional example is allowed
+!example/LindenCloud_FICTIONAL_model_audit.xlsx
+Inbox/
+Audits/
+
+# Secrets
+.env
+*.key
