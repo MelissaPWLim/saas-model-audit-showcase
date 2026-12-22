@@ -62,4 +62,4 @@ Not published: the step-by-step procedure and red flags behind each test. All da
 
 I build and review FP&A models for SaaS companies: [currentfpna.com](https://currentfpna.com)
 
-Melissa Lim, FP&A
+Melissa Lim Current FP&A Consulting
